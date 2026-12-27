@@ -22,7 +22,7 @@
 Compare US prices by model, platform and duration through the [live calculator](https://aivideowatch.com/cost-per-clip-calculator) or the [API](https://aivideowatch.com/api-docs). This repository also includes a local MCP server.
 
 <!-- SYNC:STATS_START -->
-Snapshot 2026-12-26 UTC. 102 platforms, 413 plans, 38 models and 3,140 canonical offers. Check the date and evidence on each rate.
+Snapshot 2026-12-27 UTC. 102 platforms, 413 plans, 38 models and 3,140 canonical offers. Check the date and evidence on each rate.
 <!-- SYNC:STATS_END -->
 
 ## 1080p clip prices for HappyWan, Seedance and other popular models
@@ -201,7 +201,7 @@ Each platform contributes its cheapest eligible plan. Prices exclude promotional
 | Subscription median | 5s | 10s | 10s, three attempts | 30s, three attempts |
 | --- | ---: | ---: | ---: | ---: |
 | 720p | $0.42 | $0.82 | $2.47 | $11.00 |
-| 1080p | $0.94 | $1.88 | $5.65 | $20.02 |
+| 1080p | $0.95 | $1.90 | $5.69 | $20.34 |
 | 4K | $1.99 | $3.97 | $11.91 | $65.03 |
 <!-- SYNC:MARKET_MEDIANS_END -->
 
